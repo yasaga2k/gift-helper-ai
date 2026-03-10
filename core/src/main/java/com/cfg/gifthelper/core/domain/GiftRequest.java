@@ -11,12 +11,10 @@ public class GiftRequest {
     private LocalDateTime createdAt;
     private String notes;
 
-    public GiftRequest(Long id, String recipient, String occasion, Integer budget, LocalDateTime createdAt, String notes) {
-        this.id = id;
+    public GiftRequest(String recipient, String occasion, Integer budget, String notes) {
         this.occasion = occasion;
         this.recipient = recipient;
         this.budget = budget;
-        this.createdAt = createdAt;
         this.notes = notes;
     }
 
@@ -42,5 +40,13 @@ public class GiftRequest {
 
     public String getNotes() {
         return notes;
+    }
+
+    public void setCreatedAt(LocalDateTime createdAt) {
+        this.createdAt = createdAt;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
     }
 }

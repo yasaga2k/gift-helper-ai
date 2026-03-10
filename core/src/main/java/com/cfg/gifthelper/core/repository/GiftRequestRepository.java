@@ -1,8 +1,9 @@
 package com.cfg.gifthelper.core.repository;
 
 import com.cfg.gifthelper.core.domain.GiftRequest;
+import org.springframework.data.domain.Page;
 
-import java.util.List;
+import org.springframework.data.domain.Pageable;
 import java.util.Optional;
 
 public interface GiftRequestRepository {
@@ -10,5 +11,5 @@ public interface GiftRequestRepository {
 
     Optional<GiftRequest> findById(Long id);
 
-    List<GiftRequest> findAll();
+    Page<GiftRequest> findAll(Pageable pageable);
 }
